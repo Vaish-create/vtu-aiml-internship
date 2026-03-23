@@ -1,0 +1,22 @@
+AI Around Me – Real-Life Applications of AI
+
+Google Maps Navigation
+Uses machine learning to analyze traffic patterns and suggest the fastest routes in real   time.
+2. YouTube Recommendations
+ML algorithms track watch history and preferences to recommend personalized videos.
+3. Instagram Feed & Explore
+AI ranks posts based on user interactions like likes, shares, and time spent viewing content.
+4. Google Assistant / Siri
+Uses natural language processing (NLP) to understand voice commands and respond intelligently.
+5. Email Spam Filter (Gmail)
+Machine learning models classify emails as spam or important based on patterns and past data.
+6. Amazon Product Recommendations
+Suggests products using collaborative filtering based on user behavior and purchase history.
+7. Netflix Recommendations
+AI predicts what users may like based on viewing habits and similar user profiles.
+8. Face Unlock in Smartphones
+Uses computer vision and deep learning to recognize and verify a user’s face.
+9. Online Payment Fraud Detection
+ML models detect unusual transaction patterns to prevent fraudulent activities.
+10. Swiggy/Zomato Delivery Time Prediction
+AI estimates delivery time based on traffic, distance, and restaurant preparation patterns.

@@ -1,0 +1,20 @@
+ML Idea Generator
+
+College – Student Performance Prediction
+Input: Attendance, marks, study hours
+Output: Predicted final grade
+Healthcare – Disease Prediction
+Input: Patient symptoms, medical history
+Output: Possible disease diagnosis
+Shopping – Product Recommendation System
+Input: User search history, past purchases
+Output: Recommended products
+College – Attendance Monitoring
+Input: Face recognition data
+Output: Attendance status
+Healthcare – Heart Disease Risk Detection
+Input: Age, blood pressure, cholesterol
+Output: Risk level (Low/High)
+Shopping – Price Prediction
+Input: Demand, product features
+   Output: Predicted price

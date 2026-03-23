@@ -1,0 +1,19 @@
+Spam Classifier Thinking
+
+Features:
+
+Message text
+Keywords (free, win, offer)
+Sender details
+Number of links
+
+Data Needed:
+
+Collection of spam and non-spam messages
+Labeled dataset (spam / not spam)
+
+Possible Mistakes:
+
+Normal message marked as spam (False Positive)
+Spam message not detected (False Negative)
+Similar words causing confusion
